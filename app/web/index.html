@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon-192.png">
+  <title>Pseudospacedesk</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <canvas id="screen"></canvas>
+
+  <button id="handle" aria-label="Menu"></button>
+  <div id="badge" class="hidden"></div>
+  <div id="stats" class="hidden"></div>
+
+  <div id="start" class="overlay">
+    <div class="card">
+      <h1>Pseudospacedesk</h1>
+      <p id="startStatus" class="muted">Connexion au PC…</p>
+      <button id="go" class="primary big">Afficher l'écran du PC</button>
+      <p class="muted small">Le petit onglet sur le bord gauche ouvre le menu (mode tactile, plein écran…).</p>
+    </div>
+  </div>
+
+  <div id="menu" class="overlay hidden">
+    <div class="card">
+      <h2>Réglages</h2>
+      <div class="label">Le doigt agit comme :</div>
+      <div class="seg" id="modeSeg">
+        <button data-mode="touch">Écran tactile</button>
+        <button data-mode="mouse">Souris</button>
+      </div>
+      <p id="modeHelp" class="muted small"></p>
+      <p class="muted small">Le stylet agit toujours comme un stylet Windows (avec la pression).</p>
+      <div class="buttons">
+        <button id="btnFull">Plein écran</button>
+        <button id="btnRefresh">Rafraîchir l'image</button>
+        <button id="btnStats">Statistiques</button>
+      </div>
+      <button id="btnClose" class="primary">Fermer</button>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

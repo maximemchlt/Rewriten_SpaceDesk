@@ -1,0 +1,11 @@
+# Données personnelles : réglages, journaux (chemins Windows, numéro de série de la tablette)
+config.json
+*.log*
+.claude/
+
+# Les .pyc contiennent le chemin complet du dossier utilisateur
+__pycache__/
+*.pyc
+
+# ADB et le pilote, téléchargés par les boutons de l'app
+tools/
